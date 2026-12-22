@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Default Dark Theme */
+:root {
+    font-family: Inter, system-ui, sans-serif;
+
+    --bg-primary: #171717;
+    --bg-secondary: #202020;
+    --bg-content: #1c1c1c;
+    --bg-card: #252525;
+
+    --border-color: #383838;
+
+    --text-primary: #ffffff;
+    --text-secondary: #a1a1aa;
+
+    --accent-color: #e94b9b;
+}
+
+/* Light Theme */
+:root[data-theme="light"] {
+    --bg-primary: #f5f5f5;
+    --bg-secondary: #ffffff;
+    --bg-content: #f9fafb;
+    --bg-card: #ffffff;
+
+    --border-color: #e5e7eb;
+
+    --text-primary: #171717;
+    --text-secondary: #6b7280;
+
+    --accent-color: #e94b9b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+
+    font-family: Inter, system-ui, sans-serif;
+
+    background: var(--bg-primary);
+    color: var(--text-primary);
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
